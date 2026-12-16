@@ -1,7 +1,7 @@
 [Project]
 FileName=auto_hunt.dev
 Name=auto_hunt
-Type=1
+Type=0
 Ver=2
 ObjFiles=
 Includes=
@@ -9,9 +9,9 @@ Libs=
 PrivateResource=
 ResourceIncludes=
 MakeIncludes=
-Compiler=-m32_@@_
-CppCompiler=-m32_@@_
-Linker=-m32_@@_-lbgi_@@_-lgdi32_@@_-lcomdlg32_@@_-luuid_@@_-loleaut32_@@_-lole32_@@_-static-libgcc_@@_-static-libstdc++_@@_
+Compiler=
+CppCompiler=
+Linker=-L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32_@@_
 IsCpp=1
 Icon=
 ExeOutput=
@@ -27,8 +27,8 @@ CommandLine=
 Folders=
 IncludeVersionInfo=0
 SupportXPThemes=0
-CompilerSet=0
-CompilerSettings=0000000000000000000000000
+CompilerSet=3
+CompilerSettings=0000000100000000000000000
 UnitCount=1
 
 [VersionInfo]
